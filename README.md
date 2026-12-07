@@ -16,6 +16,9 @@ Cybersecurity and digital forensics graduate. I build detection tools, mostly in
 |---|---|---|
 | [BTCSleuth](https://github.com/abdullah-talib/BTCSleuth) | Flags anomalous Bitcoin transactions with an SVM, Random Forest, AdaBoost and XGBoost ensemble. Live Binance feed, testnet simulation, PDF reports. | Python, Flask, scikit-learn, XGBoost, SQLAlchemy |
 | [NetGuard Pro](https://github.com/abdullah-talib/netguard-pro) | Network monitor with an IDS, an iptables firewall and an attack practice simulator. Detections are mapped to MITRE ATT&CK. | Python, raw sockets, iptables, Linux |
+| [sigma-rules](https://github.com/abdullah-talib/sigma-rules) | Sigma detection rules for Zeek network logs (port scans, SSH brute force, C2 ports), validated automatically with GitHub Actions on every push | Sigma, Splunk SPL, Elastic ES\|QL, Zeek |
+| [detection-lab](https://github.com/abdullah-talib/detection-lab) | Home SOC lab for testing detections end to end (in progress) | Wazuh, Sysmon, Zeek, Atomic Red Team |
+| [dfir-writeups](https://github.com/abdullah-talib/dfir-writeups) | Incident-report style write-ups of public forensic challenges (in progress) | Eric Zimmerman's tools, Volatility 3 |
 
 <details>
 <summary>NetGuard Pro detections and MITRE ATT&CK techniques</summary>
@@ -28,6 +31,10 @@ Cybersecurity and digital forensics graduate. I build detection tools, mostly in
 | DNS queries to C2 or phishing domains | T1071.004 Application Layer Protocol: DNS |
 | SYN and ICMP floods | T1498 Network Denial of Service |
 </details>
+
+## Blue Team Roadmap
+
+A free, hands-on learning path I maintain for beginners who want to become SOC analysts or DFIR investigators, focused on what employers in Germany ask for: [blue-team-roadmap](https://github.com/abdullah-talib/blue-team-roadmap)
 
 ## Skills
 
